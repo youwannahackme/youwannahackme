@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 276" width="920" height="276">
+  <defs>
+    <linearGradient id="dosBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0D14" />
+      <stop offset="100%" stop-color="#07070B" />
+    </linearGradient>
+    <filter id="dosGlow">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="920" height="276" rx="14" fill="url(#dosBg)" stroke="#F5F3F5" stroke-opacity="0.08" stroke-width="1.2" />
+  <line x1="20" y1="1" x2="310" y2="1" stroke="#D91F36" stroke-width="1.5" stroke-opacity="0.75" />
+
+  <!-- Top Header -->
+  <g transform="translate(26, 28)">
+    <line x1="0" y1="-4" x2="22" y2="-4" stroke="#D91F36" stroke-width="1.4" />
+    <text x="30" y="0" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="bold" fill="#D91F36" letter-spacing="2">
+      01 // OPERATOR DOSSIER &amp; SHINOBI PRINCIPLES
+    </text>
+    <text x="822" y="0" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="11" fill="#676370">素性 • 規律</text>
+  </g>
+  <g filter="url(#dosGlow)"><path d="M892.0,30.8L875.4,40.9M892.0,30.8L880.5,15.7M892.0,30.8L879.3,21.6M892.0,30.8L876.8,33.8M864.0,25.2L875.4,40.9M864.0,25.2L880.5,15.7M864.0,25.2L879.3,21.6M864.0,25.2L876.8,33.8M875.4,40.9L879.3,21.6M879.3,21.6L880.5,15.7M880.5,15.7L876.8,33.8M876.8,33.8L875.4,40.9" fill="none" stroke="#D91F36" stroke-width="1.0" stroke-opacity="0.82" stroke-linecap="round">
+  <animate attributeName="d" values="M892.0,30.8L875.4,40.9M892.0,30.8L880.5,15.7M892.0,30.8L879.3,21.6M892.0,30.8L876.8,33.8M864.0,25.2L875.4,40.9M864.0,25.2L880.5,15.7M864.0,25.2L879.3,21.6M864.0,25.2L876.8,33.8M875.4,40.9L879.3,21.6M879.3,21.6L880.5,15.7M880.5,15.7L876.8,33.8M876.8,33.8L875.4,40.9;M891.5,30.7L877.7,39.7M891.5,30.7L878.3,17.0M891.5,30.7L882.4,19.4M891.5,30.7L874.0,35.9M864.2,25.2L877.7,39.7M864.2,25.2L878.3,17.0M864.2,25.2L882.4,19.4M864.2,25.2L874.0,35.9M877.7,39.7L882.4,19.4M882.4,19.4L878.3,17.0M878.3,17.0L874.0,35.9M874.0,35.9L877.7,39.7;M890.3,30.5L881.1,38.1M890.3,30.5L875.1,18.7M890.3,30.5L884.2,17.5M890.3,30.5L872.2,37.9M865.1,25.4L881.1,38.1M865.1,25.4L875.1,18.7M865.1,25.4L884.2,17.5M865.1,25.4L872.2,37.9M881.1,38.1L884.2,17.5M884.2,17.5L875.1,18.7M875.1,18.7L872.2,37.9M872.2,37.9L881.1,38.1;M888.6,30.1L884.9,36.0M888.6,30.1L871.6,20.6M888.6,30.1L884.5,15.9M888.6,30.1L871.8,39.7M866.7,25.7L884.9,36.0M866.7,25.7L871.6,20.6M866.7,25.7L884.5,15.9M866.7,25.7L871.8,39.7M884.9,36.0L884.5,15.9M884.5,15.9L871.6,20.6M871.6,20.6L871.8,39.7M871.8,39.7L884.9,36.0;M886.4,29.7L888.4,33.5M886.4,29.7L868.3,22.9M886.4,29.7L883.2,14.7M886.4,29.7L872.8,41.1M868.9,26.1L888.4,33.5M868.9,26.1L868.3,22.9M868.9,26.1L883.2,14.7M868.9,26.1L872.8,41.1M888.4,33.5L883.2,14.7M883.2,14.7L868.3,22.9M868.3,22.9L872.8,41.1M872.8,41.1L888.4,33.5;M883.8,29.2L890.9,30.6M883.8,29.2L865.7,25.5M883.8,29.2L880.8,14.0M883.8,29.2L875.2,42.0M871.6,26.7L890.9,30.6M871.6,26.7L865.7,25.5M871.6,26.7L880.8,14.0M871.6,26.7L875.2,42.0M890.9,30.6L880.8,14.0M880.8,14.0L865.7,25.5M865.7,25.5L875.2,42.0M875.2,42.0L890.9,30.6;M881.0,28.6L892.1,27.6M881.0,28.6L864.2,28.4M881.0,28.6L877.7,13.8M881.0,28.6L878.3,42.3M874.7,27.3L892.1,27.6M874.7,27.3L864.2,28.4M874.7,27.3L877.7,13.8M874.7,27.3L878.3,42.3M892.1,27.6L877.7,13.8M877.7,13.8L864.2,28.4M864.2,28.4L878.3,42.3M878.3,42.3L892.1,27.6;M878.0,28.0L891.9,24.5M878.0,28.0L864.1,31.5M878.0,28.0L874.5,14.1M878.0,28.0L881.5,41.9M878.0,28.0L891.9,24.5M878.0,28.0L864.1,31.5M878.0,28.0L874.5,14.1M878.0,28.0L881.5,41.9M891.9,24.5L874.5,14.1M874.5,14.1L864.1,31.5M864.1,31.5L881.5,41.9M881.5,41.9L891.9,24.5;M875.0,27.4L890.3,21.5M875.0,27.4L865.4,34.7M875.0,27.4L871.6,15.2M875.0,27.4L884.3,40.6M881.3,28.7L890.3,21.5M881.3,28.7L865.4,34.7M881.3,28.7L871.6,15.2M881.3,28.7L884.3,40.6M890.3,21.5L871.6,15.2M871.6,15.2L865.4,34.7M865.4,34.7L884.3,40.6M884.3,40.6L890.3,21.5;M872.2,26.8L887.9,18.8M872.2,26.8L867.8,37.5M872.2,26.8L869.7,17.1M872.2,26.8L886.0,38.5M884.4,29.3L887.9,18.8M884.4,29.3L867.8,37.5M884.4,29.3L869.7,17.1M884.4,29.3L886.0,38.5M887.9,18.8L869.7,17.1M869.7,17.1L867.8,37.5M867.8,37.5L886.0,38.5M886.0,38.5L887.9,18.8;M869.6,26.3L885.2,16.5M869.6,26.3L870.6,39.8M869.6,26.3L869.1,19.7M869.6,26.3L886.4,35.8M887.1,29.9L885.2,16.5M887.1,29.9L870.6,39.8M887.1,29.9L869.1,19.7M887.1,29.9L886.4,35.8M885.2,16.5L869.1,19.7M869.1,19.7L870.6,39.8M870.6,39.8L886.4,35.8M886.4,35.8L885.2,16.5;M867.4,25.9L882.7,14.8M867.4,25.9L873.3,41.4M867.4,25.9L869.8,23.0M867.4,25.9L885.6,32.6M889.3,30.3L882.7,14.8M889.3,30.3L873.3,41.4M889.3,30.3L869.8,23.0M889.3,30.3L885.6,32.6M882.7,14.8L869.8,23.0M869.8,23.0L873.3,41.4M873.3,41.4L885.6,32.6M885.6,32.6L882.7,14.8;M865.7,25.5L880.8,14.0M865.7,25.5L875.2,42.0M865.7,25.5L871.6,26.7M865.7,25.5L883.8,29.2M890.9,30.6L880.8,14.0M890.9,30.6L875.2,42.0M890.9,30.6L871.6,26.7M890.9,30.6L883.8,29.2M880.8,14.0L871.6,26.7M871.6,26.7L875.2,42.0M875.2,42.0L883.8,29.2M883.8,29.2L880.8,14.0;M864.5,25.3L880.1,14.0M864.5,25.3L876.0,41.6M864.5,25.3L874.1,30.7M864.5,25.3L881.5,25.6M891.8,30.8L880.1,14.0M891.8,30.8L876.0,41.6M891.8,30.8L874.1,30.7M891.8,30.8L881.5,25.6M880.1,14.0L874.1,30.7M874.1,30.7L876.0,41.6M876.0,41.6L881.5,25.6M881.5,25.6L880.1,14.0;M864.0,25.2L880.6,15.1M864.0,25.2L875.5,40.3M864.0,25.2L876.7,34.4M864.0,25.2L879.2,22.2M892.0,30.8L880.6,15.1M892.0,30.8L875.5,40.3M892.0,30.8L876.7,34.4M892.0,30.8L879.2,22.2M880.6,15.1L876.7,34.4M876.7,34.4L875.5,40.3M875.5,40.3L879.2,22.2M879.2,22.2L880.6,15.1;M864.2,25.2L882.3,17.1M864.2,25.2L874.0,38.2M864.2,25.2L878.7,37.6M864.2,25.2L877.4,19.1M891.5,30.7L882.3,17.1M891.5,30.7L874.0,38.2M891.5,30.7L878.7,37.6M891.5,30.7L877.4,19.1M882.3,17.1L878.7,37.6M878.7,37.6L874.0,38.2M874.0,38.2L877.4,19.1M877.4,19.1L882.3,17.1;M865.1,25.4L884.8,19.9M865.1,25.4L871.7,35.5M865.1,25.4L879.6,40.1M865.1,25.4L876.5,16.6M890.3,30.5L884.8,19.9M890.3,30.5L871.7,35.5M890.3,30.5L879.6,40.1M890.3,30.5L876.5,16.6M884.8,19.9L879.6,40.1M879.6,40.1L871.7,35.5M871.7,35.5L876.5,16.6M876.5,16.6L884.8,19.9;M866.7,25.7L887.5,23.4M866.7,25.7L869.2,32.3M866.7,25.7L879.2,41.7M866.7,25.7L876.8,14.8M888.6,30.1L887.5,23.4M888.6,30.1L869.2,32.3M888.6,30.1L879.2,41.7M888.6,30.1L876.8,14.8M887.5,23.4L879.2,41.7M879.2,41.7L869.2,32.3M869.2,32.3L876.8,14.8M876.8,14.8L887.5,23.4;M868.9,26.1L889.7,27.0M868.9,26.1L867.1,28.9M868.9,26.1L877.7,42.3M868.9,26.1L878.3,13.9M886.4,29.7L889.7,27.0M886.4,29.7L867.1,28.9M886.4,29.7L877.7,42.3M886.4,29.7L878.3,13.9M889.7,27.0L877.7,42.3M877.7,42.3L867.1,28.9M867.1,28.9L878.3,13.9M878.3,13.9L889.7,27.0;M871.6,26.7L890.9,30.6M871.6,26.7L865.7,25.5M871.6,26.7L875.1,42.0M871.6,26.7L880.9,14.0M883.8,29.2L890.9,30.6M883.8,29.2L865.7,25.5M883.8,29.2L875.1,42.0M883.8,29.2L880.9,14.0M890.9,30.6L875.1,42.0M875.1,42.0L865.7,25.5M865.7,25.5L880.9,14.0M880.9,14.0L890.9,30.6;M874.7,27.3L890.8,33.9M874.7,27.3L865.5,22.2M874.7,27.3L872.2,41.0M874.7,27.3L883.8,14.9M881.0,28.6L890.8,33.9M881.0,28.6L865.5,22.2M881.0,28.6L872.2,41.0M881.0,28.6L883.8,14.9M890.8,33.9L872.2,41.0M872.2,41.0L865.5,22.2M865.5,22.2L883.8,14.9M883.8,14.9L890.8,33.9;M878.0,28.0L889.4,36.7M878.0,28.0L866.6,19.3M878.0,28.0L869.3,39.4M878.0,28.0L886.7,16.6M878.0,28.0L889.4,36.7M878.0,28.0L866.6,19.3M878.0,28.0L869.3,39.4M878.0,28.0L886.7,16.6M889.4,36.7L869.3,39.4M869.3,39.4L866.6,19.3M866.6,19.3L886.7,16.6M886.7,16.6L889.4,36.7;M881.3,28.7L886.8,38.8M881.3,28.7L869.0,17.0M881.3,28.7L867.2,37.3M881.3,28.7L888.7,18.9M875.0,27.4L886.8,38.8M875.0,27.4L869.0,17.0M875.0,27.4L867.2,37.3M875.0,27.4L888.7,18.9M886.8,38.8L867.2,37.3M867.2,37.3L869.0,17.0M869.0,17.0L888.7,18.9M888.7,18.9L886.8,38.8;M884.4,29.3L883.6,40.4M884.4,29.3L872.3,15.2M884.4,29.3L866.1,34.8M884.4,29.3L889.4,21.4M872.2,26.8L883.6,40.4M872.2,26.8L872.3,15.2M872.2,26.8L866.1,34.8M872.2,26.8L889.4,21.4M883.6,40.4L866.1,34.8M866.1,34.8L872.3,15.2M872.3,15.2L889.4,21.4M889.4,21.4L883.6,40.4;M887.1,29.9L880.1,41.4M887.1,29.9L875.8,14.2M887.1,29.9L866.5,32.2M887.1,29.9L888.8,24.1M869.6,26.3L880.1,41.4M869.6,26.3L875.8,14.2M869.6,26.3L866.5,32.2M869.6,26.3L888.8,24.1M880.1,41.4L866.5,32.2M866.5,32.2L875.8,14.2M875.8,14.2L888.8,24.1M888.8,24.1L880.1,41.4;M889.3,30.3L877.2,41.9M889.3,30.3L878.8,13.8M889.3,30.3L868.4,29.4M889.3,30.3L886.8,26.7M867.4,25.9L877.2,41.9M867.4,25.9L878.8,13.8M867.4,25.9L868.4,29.4M867.4,25.9L886.8,26.7M877.2,41.9L868.4,29.4M868.4,29.4L878.8,13.8M878.8,13.8L886.8,26.7M886.8,26.7L877.2,41.9;M890.9,30.6L875.2,42.0M890.9,30.6L880.8,14.0M890.9,30.6L871.6,26.7M890.9,30.6L883.8,29.2M865.7,25.5L875.2,42.0M865.7,25.5L880.8,14.0M865.7,25.5L871.6,26.7M865.7,25.5L883.8,29.2M875.2,42.0L871.6,26.7M871.6,26.7L880.8,14.0M880.8,14.0L883.8,29.2M883.8,29.2L875.2,42.0;M891.8,30.8L874.5,41.7M891.8,30.8L881.4,14.6M891.8,30.8L875.5,24.0M891.8,30.8L880.3,31.6M864.5,25.3L874.5,41.7M864.5,25.3L881.4,14.6M864.5,25.3L875.5,24.0M864.5,25.3L880.3,31.6M874.5,41.7L875.5,24.0M875.5,24.0L881.4,14.6M881.4,14.6L880.3,31.6M880.3,31.6L874.5,41.7;M892.0,30.8L875.4,40.9M892.0,30.8L880.5,15.7M892.0,30.8L879.3,21.6M892.0,30.8L876.8,33.8M864.0,25.2L875.4,40.9M864.0,25.2L880.5,15.7M864.0,25.2L879.3,21.6M864.0,25.2L876.8,33.8M875.4,40.9L879.3,21.6M879.3,21.6L880.5,15.7M880.5,15.7L876.8,33.8M876.8,33.8L875.4,40.9" dur="9.0s" repeatCount="indefinite" />
+</path></g>
+
+  <!-- Left Column: Operator Dossier Panel -->
+  <rect x="16" y="48" width="386" height="210" rx="10" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.07" />
+  <text x="26" y="74" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#676370" letter-spacing="1.1">NAME</text>
+<text x="385" y="74" text-anchor="end" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#F5F3F5">Shoaib Arshad</text>
+<line x1="26" y1="81" x2="385" y2="81" stroke="#F5F3F5" stroke-opacity="0.05" /><text x="26" y="98" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#676370" letter-spacing="1.1">ALIAS</text>
+<text x="385" y="98" text-anchor="end" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#D91F36">whoami_404</text>
+<line x1="26" y1="105" x2="385" y2="105" stroke="#F5F3F5" stroke-opacity="0.05" /><text x="26" y="122" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#676370" letter-spacing="1.1">GITHUB</text>
+<text x="385" y="122" text-anchor="end" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#F5F3F5">@youwannahackme</text>
+<line x1="26" y1="129" x2="385" y2="129" stroke="#F5F3F5" stroke-opacity="0.05" /><text x="26" y="146" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#676370" letter-spacing="1.1">FOCUS</text>
+<text x="385" y="146" text-anchor="end" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#F5F3F5">Web Security &amp; Offensive Tooling</text>
+<line x1="26" y1="153" x2="385" y2="153" stroke="#F5F3F5" stroke-opacity="0.05" /><text x="26" y="170" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#676370" letter-spacing="1.1">TRAINING</text>
+<text x="385" y="170" text-anchor="end" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#F5F3F5">PortSwigger Academy &amp; HTB</text>
+<line x1="26" y1="177" x2="385" y2="177" stroke="#F5F3F5" stroke-opacity="0.05" /><text x="26" y="194" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#676370" letter-spacing="1.1">RESEARCH</text>
+<text x="385" y="194" text-anchor="end" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#F5F3F5">Riphah International University</text>
+<line x1="26" y1="201" x2="385" y2="201" stroke="#F5F3F5" stroke-opacity="0.05" /><text x="26" y="218" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#676370" letter-spacing="1.1">ACTIVE SINCE</text>
+<text x="385" y="218" text-anchor="end" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#F5F3F5">March 2025</text>
+<line x1="26" y1="225" x2="385" y2="225" stroke="#F5F3F5" stroke-opacity="0.05" />
+  <text x="26" y="246" font-family="'JetBrains Mono', monospace" font-size="9" fill="#96929D" font-style="italic">
+    "Documenting my journey from OWASP labs to live bug bounties."
+  </text>
+
+  <!-- Right Column: 3 Engineering Principles -->
+  <g transform="translate(425, 58)">
+  <rect width="470" height="58" rx="8" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.08" stroke-width="1" />
+  <rect x="0" y="0" width="3" height="58" rx="1.5" fill="#D91F36" />
+  <text x="16" y="21" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#D91F36" letter-spacing="1.4">01 // PRECISION OVER NOISE</text>
+  <text x="454" y="22" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="13" fill="#F5F3F5" fill-opacity="0.18">神威</text>
+  <text x="16" y="42" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" fill="#96929D">Multi-signal heuristics, value-shape analysis &amp; headless verification.</text>
+</g><g transform="translate(425, 126)">
+  <rect width="470" height="58" rx="8" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.08" stroke-width="1" />
+  <rect x="0" y="0" width="3" height="58" rx="1.5" fill="#D91F36" />
+  <text x="16" y="21" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#D91F36" letter-spacing="1.4">02 // RECONNAISSANCE FIRST</text>
+  <text x="454" y="22" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="13" fill="#F5F3F5" fill-opacity="0.18">月読</text>
+  <text x="16" y="42" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" fill="#96929D">Unseen subdomains, SPA endpoints &amp; source-map leaks decide engagements.</text>
+</g><g transform="translate(425, 194)">
+  <rect width="470" height="58" rx="8" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.08" stroke-width="1" />
+  <rect x="0" y="0" width="3" height="58" rx="1.5" fill="#D91F36" />
+  <text x="16" y="21" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#D91F36" letter-spacing="1.4">03 // FIRST-PRINCIPLES TOOLING</text>
+  <text x="454" y="22" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="13" fill="#F5F3F5" fill-opacity="0.18">天照</text>
+  <text x="16" y="42" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11" fill="#96929D">Concurrent Go CLIs, Python analyzers &amp; passive Manifest V3 extensions.</text>
+</g>
+</svg>

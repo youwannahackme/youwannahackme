@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 292" width="920" height="292">
+  <rect width="920" height="292" rx="14" fill="#0D0D14" stroke="#F5F3F5" stroke-opacity="0.08" stroke-width="1.2" />
+
+  <g transform="translate(26, 28)">
+    <line x1="0" y1="-4" x2="22" y2="-4" stroke="#D91F36" stroke-width="1.4" />
+    <text x="30" y="0" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="bold" fill="#D91F36" letter-spacing="2">
+      05 // VERIFIED TECHNOLOGY ARSENAL &amp; CODEBASE SHARE
+    </text>
+    <text x="868" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#676370">2.33 MB INDEXED · 技術</text>
+  </g>
+
+  <text x="26" y="54" font-family="'JetBrains Mono', monospace" font-size="9" fill="#96929D" letter-spacing="1.2">BYTE-LEVEL LANGUAGE BREAKDOWN (GITHUB API)</text>
+  <g transform="translate(26, 70)">
+  <text font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#F5F3F5">Go</text>
+  <text x="380" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#4cb8d8" font-weight="bold">78.5% <tspan fill="#676370" font-weight="normal">(1874.3 KB)</tspan></text>
+  <rect y="8" width="380" height="5.5" rx="2.7" fill="#171722" />
+  <rect y="8" width="298.3" height="5.5" rx="2.7" fill="#4cb8d8">
+    <animate attributeName="width" values="298.3;262.5;298.3" dur="4s" begin="0.00s" repeatCount="indefinite" />
+  </rect>
+</g><g transform="translate(26, 104)">
+  <text font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#F5F3F5">Python</text>
+  <text x="380" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#d4b04c" font-weight="bold">10.7% <tspan fill="#676370" font-weight="normal">(255.5 KB)</tspan></text>
+  <rect y="8" width="380" height="5.5" rx="2.7" fill="#171722" />
+  <rect y="8" width="40.7" height="5.5" rx="2.7" fill="#d4b04c">
+    <animate attributeName="width" values="40.7;35.8;40.7" dur="4s" begin="0.25s" repeatCount="indefinite" />
+  </rect>
+</g><g transform="translate(26, 138)">
+  <text font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#F5F3F5">JavaScript</text>
+  <text x="380" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#e0c35a" font-weight="bold">6.4% <tspan fill="#676370" font-weight="normal">(152.7 KB)</tspan></text>
+  <rect y="8" width="380" height="5.5" rx="2.7" fill="#171722" />
+  <rect y="8" width="24.3" height="5.5" rx="2.7" fill="#e0c35a">
+    <animate attributeName="width" values="24.3;21.4;24.3" dur="4s" begin="0.50s" repeatCount="indefinite" />
+  </rect>
+</g><g transform="translate(26, 172)">
+  <text font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#F5F3F5">CSS</text>
+  <text x="380" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#8a78c9" font-weight="bold">1.8% <tspan fill="#676370" font-weight="normal">(43.1 KB)</tspan></text>
+  <rect y="8" width="380" height="5.5" rx="2.7" fill="#171722" />
+  <rect y="8" width="14" height="5.5" rx="2.7" fill="#8a78c9">
+    <animate attributeName="width" values="14;12.3;14" dur="4s" begin="0.75s" repeatCount="indefinite" />
+  </rect>
+</g><g transform="translate(26, 206)">
+  <text font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#F5F3F5">HTML</text>
+  <text x="380" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#d67652" font-weight="bold">1.5% <tspan fill="#676370" font-weight="normal">(36.9 KB)</tspan></text>
+  <rect y="8" width="380" height="5.5" rx="2.7" fill="#171722" />
+  <rect y="8" width="14" height="5.5" rx="2.7" fill="#d67652">
+    <animate attributeName="width" values="14;12.3;14" dur="4s" begin="1.00s" repeatCount="indefinite" />
+  </rect>
+</g><g transform="translate(26, 240)">
+  <text font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#F5F3F5">TeX</text>
+  <text x="380" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#6aa888" font-weight="bold">1.0% <tspan fill="#676370" font-weight="normal">(24.1 KB)</tspan></text>
+  <rect y="8" width="380" height="5.5" rx="2.7" fill="#171722" />
+  <rect y="8" width="14" height="5.5" rx="2.7" fill="#6aa888">
+    <animate attributeName="width" values="14;12.3;14" dur="4s" begin="1.25s" repeatCount="indefinite" />
+  </rect>
+</g>
+
+  <line x1="432" y1="48" x2="432" y2="272" stroke="#F5F3F5" stroke-opacity="0.06" />
+
+  <text x="456" y="54" font-family="'JetBrains Mono', monospace" font-size="9" fill="#96929D" letter-spacing="1.2">EVIDENCE-BACKED STACK &amp; TRAINING</text>
+  <g transform="translate(456, 66)">
+  <rect width="438" height="42" rx="7" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.07" />
+  <rect width="3" height="42" rx="1.5" fill="#D91F36" />
+  <text x="14" y="16" font-family="'JetBrains Mono', monospace" font-size="9.2" font-weight="bold" fill="#D91F36" letter-spacing="1.2">OFFENSIVE ENGINES</text>
+  <text x="14" y="32" font-family="'Inter', sans-serif" font-size="10" fill="#C9C5CF">Chromedp Headless Verification · 68 OSINT Feeds · Genetic WAF Fuzzing</text>
+</g><g transform="translate(456, 118)">
+  <rect width="438" height="42" rx="7" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.07" />
+  <rect width="3" height="42" rx="1.5" fill="#D91F36" />
+  <text x="14" y="16" font-family="'JetBrains Mono', monospace" font-size="9.2" font-weight="bold" fill="#D91F36" letter-spacing="1.2">SECURITY APIs</text>
+  <text x="14" y="32" font-family="'Inter', sans-serif" font-size="10" fill="#C9C5CF">Manifest V3 · NVD · FIRST.org EPSS · CISA KEV · Wayback · AlienVault OTX</text>
+</g><g transform="translate(456, 170)">
+  <rect width="438" height="42" rx="7" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.07" />
+  <rect width="3" height="42" rx="1.5" fill="#D91F36" />
+  <text x="14" y="16" font-family="'JetBrains Mono', monospace" font-size="9.2" font-weight="bold" fill="#D91F36" letter-spacing="1.2">STANDARDS &amp; TTPs</text>
+  <text x="14" y="32" font-family="'Inter', sans-serif" font-size="10" fill="#C9C5CF">MITRE ATT&amp;CK Mapping · SARIF / JSON CI Reporting · Value-Shape Heuristics</text>
+</g><g transform="translate(456, 222)">
+  <rect width="438" height="42" rx="7" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.07" />
+  <rect width="3" height="42" rx="1.5" fill="#D91F36" />
+  <text x="14" y="16" font-family="'JetBrains Mono', monospace" font-size="9.2" font-weight="bold" fill="#D91F36" letter-spacing="1.2">PLATFORMS &amp; LABS</text>
+  <text x="14" y="32" font-family="'Inter', sans-serif" font-size="10" fill="#C9C5CF">Linux / macOS / Windows · Docker · PortSwigger Academy · Hack The Box</text>
+</g>
+</svg>

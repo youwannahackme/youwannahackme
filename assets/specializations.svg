@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 302" width="920" height="302">
+  <rect width="920" height="302" rx="14" fill="#0D0D14" stroke="#F5F3F5" stroke-opacity="0.08" stroke-width="1.2" />
+
+  <g transform="translate(24, 28)">
+    <line x1="0" y1="-4" x2="22" y2="-4" stroke="#D91F36" stroke-width="1.4" />
+    <text x="30" y="0" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="bold" fill="#D91F36" letter-spacing="2">
+      02 // OFFENSIVE SECURITY SPECIALIZATIONS
+    </text>
+    <text x="872" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#676370">4 VERIFIED DOMAINS · 専門</text>
+  </g>
+
+  <g transform="translate(20, 56)">
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.6s" begin="0.0s" repeatCount="indefinite" />
+    <rect x="3" y="4" width="430" height="108" rx="10" fill="#8B1024" fill-opacity="0.14" />
+    <rect width="430" height="108" rx="10" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="14" y1="1" x2="180" y2="1" stroke="#D91F36" stroke-width="1.4" stroke-opacity="0.7" />
+    <text x="16" y="23" font-family="'Cinzel', Georgia, serif" font-size="13.5" font-weight="700" fill="#F5F3F5" letter-spacing="0.5">Attack-Surface Reconnaissance</text>
+    <text x="16" y="38" font-family="'JetBrains Mono', monospace" font-size="8.4" fill="#D91F36" letter-spacing="0.9">OSINT, DNS &amp; SPA SPIDERING</text>
+    <text x="414" y="32" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="22" fill="#F5F3F5" fill-opacity="0.09">探索</text>
+    <circle cx="16" cy="55" r="2.2" fill="#D91F36" />
+<text x="24" y="58" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">68+ Passive OSINT Sources</text><circle cx="222" cy="55" r="2.2" fill="#D91F36" />
+<text x="230" y="58" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">Dynamic Wildcard DNS Filter</text><circle cx="16" cy="73" r="2.2" fill="#D91F36" />
+<text x="24" y="76" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">Headless Chromium SPA Crawl</text><circle cx="222" cy="73" r="2.2" fill="#D91F36" />
+<text x="230" y="76" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">JS &amp; Source-Map Extraction</text>
+    <line x1="16" y1="87" x2="414" y2="87" stroke="#F5F3F5" stroke-opacity="0.06" />
+    <text x="16" y="100" font-family="'JetBrains Mono', monospace" font-size="8.4" fill="#676370">BACKED BY: <tspan fill="#96929D">subix · urlreeper · ScriptSentry</tspan></text>
+  </g>
+</g><g transform="translate(470, 56)">
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.6s" begin="0.5s" repeatCount="indefinite" />
+    <rect x="3" y="4" width="430" height="108" rx="10" fill="#8B1024" fill-opacity="0.14" />
+    <rect width="430" height="108" rx="10" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="14" y1="1" x2="180" y2="1" stroke="#D91F36" stroke-width="1.4" stroke-opacity="0.7" />
+    <text x="16" y="23" font-family="'Cinzel', Georgia, serif" font-size="13.5" font-weight="700" fill="#F5F3F5" letter-spacing="0.5">Web Application Security</text>
+    <text x="16" y="38" font-family="'JetBrains Mono', monospace" font-size="8.4" fill="#D91F36" letter-spacing="0.9">XSS, CORS, CACHE POISONING &amp; HEURISTICS</text>
+    <text x="414" y="32" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="22" fill="#F5F3F5" fill-opacity="0.09">脆弱</text>
+    <circle cx="16" cy="55" r="2.2" fill="#D91F36" />
+<text x="24" y="58" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">Reflected &amp; DOM XSS Verification</text><circle cx="222" cy="55" r="2.2" fill="#D91F36" />
+<text x="230" y="58" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">CORS Fuzzing &amp; Null-Byte Bypass</text><circle cx="16" cy="73" r="2.2" fill="#D91F36" />
+<text x="24" y="76" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">Host Header &amp; Cache Poisoning</text><circle cx="222" cy="73" r="2.2" fill="#D91F36" />
+<text x="230" y="76" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">Value-Shape Endpoint Triage</text>
+    <line x1="16" y1="87" x2="414" y2="87" stroke="#F5F3F5" stroke-opacity="0.06" />
+    <text x="16" y="100" font-family="'JetBrains Mono', monospace" font-size="8.4" fill="#676370">BACKED BY: <tspan fill="#96929D">XSSReaper · OriginStrike · phantomheader · vulncat</tspan></text>
+  </g>
+</g><g transform="translate(20, 178)">
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.6s" begin="1.0s" repeatCount="indefinite" />
+    <rect x="3" y="4" width="430" height="108" rx="10" fill="#8B1024" fill-opacity="0.14" />
+    <rect width="430" height="108" rx="10" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="14" y1="1" x2="180" y2="1" stroke="#D91F36" stroke-width="1.4" stroke-opacity="0.7" />
+    <text x="16" y="23" font-family="'Cinzel', Georgia, serif" font-size="13.5" font-weight="700" fill="#F5F3F5" letter-spacing="0.5">Security Tool Development</text>
+    <text x="16" y="38" font-family="'JetBrains Mono', monospace" font-size="8.4" fill="#D91F36" letter-spacing="0.9">CONCURRENT GO &amp; MANIFEST V3 EXTENSIONS</text>
+    <text x="414" y="32" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="22" fill="#F5F3F5" fill-opacity="0.09">自動</text>
+    <circle cx="16" cy="55" r="2.2" fill="#D91F36" />
+<text x="24" y="58" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">High-Concurrency Go Pipelines</text><circle cx="222" cy="55" r="2.2" fill="#D91F36" />
+<text x="230" y="58" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">Passive Manifest V3 Extensions</text><circle cx="16" cy="73" r="2.2" fill="#D91F36" />
+<text x="24" y="76" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">Genetic Algorithm WAF Fuzzing</text><circle cx="222" cy="73" r="2.2" fill="#D91F36" />
+<text x="230" y="76" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">1-Click PoC &amp; SARIF / JSON</text>
+    <line x1="16" y1="87" x2="414" y2="87" stroke="#F5F3F5" stroke-opacity="0.06" />
+    <text x="16" y="100" font-family="'JetBrains Mono', monospace" font-size="8.4" fill="#676370">BACKED BY: <tspan fill="#96929D">subix · phantomheader · Origin Auditor · Secret Hunter</tspan></text>
+  </g>
+</g><g transform="translate(470, 178)">
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.6s" begin="1.5s" repeatCount="indefinite" />
+    <rect x="3" y="4" width="430" height="108" rx="10" fill="#8B1024" fill-opacity="0.14" />
+    <rect width="430" height="108" rx="10" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.09" stroke-width="1" />
+    <line x1="14" y1="1" x2="180" y2="1" stroke="#D91F36" stroke-width="1.4" stroke-opacity="0.7" />
+    <text x="16" y="23" font-family="'Cinzel', Georgia, serif" font-size="13.5" font-weight="700" fill="#F5F3F5" letter-spacing="0.5">Vulnerability &amp; Security Research</text>
+    <text x="16" y="38" font-family="'JetBrains Mono', monospace" font-size="8.4" fill="#D91F36" letter-spacing="0.9">CVE TRIAGE, MALWARE &amp; INTEGRITY</text>
+    <text x="414" y="32" text-anchor="end" font-family="'Segoe UI', sans-serif" font-size="22" fill="#F5F3F5" fill-opacity="0.09">研究</text>
+    <circle cx="16" cy="55" r="2.2" fill="#D91F36" />
+<text x="24" y="58" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">CVSS / EPSS / CISA KEV Intel</text><circle cx="222" cy="55" r="2.2" fill="#D91F36" />
+<text x="230" y="58" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">AST &amp; Neuro-Symbolic Analysis</text><circle cx="16" cy="73" r="2.2" fill="#D91F36" />
+<text x="24" y="76" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">MITRE ATT&amp;CK TTP Mapping</text><circle cx="222" cy="73" r="2.2" fill="#D91F36" />
+<text x="230" y="76" font-family="'JetBrains Mono', monospace" font-size="9.2" fill="#C9C5CF">Update Tampering Witnessing</text>
+    <line x1="16" y1="87" x2="414" y2="87" stroke="#F5F3F5" stroke-opacity="0.06" />
+    <text x="16" y="100" font-family="'JetBrains Mono', monospace" font-size="8.4" fill="#676370">BACKED BY: <tspan fill="#96929D">CVE Hunter Pro · Semantic-Deobfuscation · FLASHWINDOW</tspan></text>
+  </g>
+</g>
+</svg>

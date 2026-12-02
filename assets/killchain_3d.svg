@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330">
+  <defs>
+    <linearGradient id="kcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0D14" />
+      <stop offset="100%" stop-color="#07070B" />
+    </linearGradient>
+    <filter id="kcGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="920" height="330" rx="14" fill="url(#kcBg)" stroke="#F5F3F5" stroke-opacity="0.08" stroke-width="1.2" />
+
+  <g transform="translate(24, 26)">
+    <line x1="0" y1="-4" x2="22" y2="-4" stroke="#D91F36" stroke-width="1.4" />
+    <text x="30" y="0" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="bold" fill="#D91F36" letter-spacing="2">
+      03 // KAMUI 3D ISOMETRIC OFFENSIVE KILL-CHAIN
+    </text>
+    <text x="872" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#96929D">RECON → TRIAGE → VERIFICATION</text>
+  </g>
+
+  <g><line x1="434.0" y1="25.0" x2="18.3" y2="265.0" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="442.7" y1="30.0" x2="893.0" y2="290.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="473.0" y1="47.5" x2="57.3" y2="287.5" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="408.0" y1="50.0" x2="858.4" y2="310.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="512.0" y1="70.0" x2="96.3" y2="310.0" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="373.4" y1="70.0" x2="823.7" y2="330.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="550.9" y1="92.5" x2="135.2" y2="332.5" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="338.8" y1="90.0" x2="789.1" y2="350.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="589.9" y1="115.0" x2="174.2" y2="355.0" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="304.1" y1="110.0" x2="754.4" y2="370.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="628.9" y1="137.5" x2="213.2" y2="377.5" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="269.5" y1="130.0" x2="719.8" y2="390.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="667.8" y1="160.0" x2="252.2" y2="400.0" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="234.8" y1="150.0" x2="685.2" y2="410.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="706.8" y1="182.5" x2="291.1" y2="422.5" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="200.2" y1="170.0" x2="650.5" y2="430.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="745.8" y1="205.0" x2="330.1" y2="445.0" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="165.6" y1="190.0" x2="615.9" y2="450.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="784.8" y1="227.5" x2="369.1" y2="467.5" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="130.9" y1="210.0" x2="581.2" y2="470.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="823.7" y1="250.0" x2="408.0" y2="490.0" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="96.3" y1="230.0" x2="546.6" y2="490.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="862.7" y1="272.5" x2="447.0" y2="512.5" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="61.6" y1="250.0" x2="512.0" y2="510.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /><line x1="901.7" y1="295.0" x2="486.0" y2="535.0" stroke="#D91F36" stroke-opacity="0.11" stroke-width="0.7" /><line x1="27.0" y1="270.0" x2="477.3" y2="530.0" stroke="#F5F3F5" stroke-opacity="0.06" stroke-width="0.7" /></g>
+
+  <!-- Satellites -->
+  <line x1="258" y1="74" x2="428" y2="74" stroke="#D91F36" stroke-opacity="0.35" stroke-dasharray="4 4" />
+  <line x1="492" y1="74" x2="662" y2="74" stroke="#D91F36" stroke-opacity="0.35" stroke-dasharray="4 4" />
+
+  <g transform="translate(152, 74)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.2s" repeatCount="indefinite" />
+      <rect x="-106" y="-20" width="212" height="40" rx="8" fill="#12121A" stroke="#D91F36" stroke-opacity="0.4" />
+      <circle cx="-90" cy="0" r="3" fill="#D91F36" />
+      <text x="-79" y="-3" font-family="'JetBrains Mono', monospace" font-size="9.8" font-weight="bold" fill="#F5F3F5">4 MANIFEST V3 EXTENSIONS</text>
+      <text x="-79" y="11" font-family="'JetBrains Mono', monospace" font-size="8.4" fill="#96929D">ScriptSentry · CVE · Secret · CORS</text>
+    </g>
+  </g>
+
+  <g transform="translate(768, 74)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4.2s" begin="1.6s" repeatCount="indefinite" />
+      <rect x="-106" y="-20" width="212" height="40" rx="8" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.16" />
+      <circle cx="-90" cy="0" r="3" fill="#D91F36" />
+      <text x="-79" y="-3" font-family="'JetBrains Mono', monospace" font-size="9.8" font-weight="bold" fill="#F5F3F5">SECURITY RESEARCH</text>
+      <text x="-79" y="11" font-family="'JetBrains Mono', monospace" font-size="8.4" fill="#96929D">Deobfuscation · FLASHWINDOW</text>
+    </g>
+  </g>
+
+  <g filter="url(#kcGlow)"><path d="M484.3,78.9L455.4,96.7M484.3,78.9L464.3,52.9M484.3,78.9L462.3,62.6M484.3,78.9L458.0,83.8M435.7,69.1L455.4,96.7M435.7,69.1L464.3,52.9M435.7,69.1L462.3,62.6M435.7,69.1L458.0,83.8M455.4,96.7L462.3,62.6M462.3,62.6L464.3,52.9M464.3,52.9L458.0,83.8M458.0,83.8L455.4,96.7" fill="none" stroke="#D91F36" stroke-width="1.2" stroke-opacity="0.88" stroke-linecap="round">
+  <animate attributeName="d" values="M484.3,78.9L455.4,96.7M484.3,78.9L464.3,52.9M484.3,78.9L462.3,62.6M484.3,78.9L458.0,83.8M435.7,69.1L455.4,96.7M435.7,69.1L464.3,52.9M435.7,69.1L462.3,62.6M435.7,69.1L458.0,83.8M455.4,96.7L462.3,62.6M462.3,62.6L464.3,52.9M464.3,52.9L458.0,83.8M458.0,83.8L455.4,96.7;M483.4,78.7L458.9,95.0M483.4,78.7L461.0,55.0M483.4,78.7L467.2,59.2M483.4,78.7L453.7,87.0M435.8,69.1L458.9,95.0M435.8,69.1L461.0,55.0M435.8,69.1L467.2,59.2M435.8,69.1L453.7,87.0M458.9,95.0L467.2,59.2M467.2,59.2L461.0,55.0M461.0,55.0L453.7,87.0M453.7,87.0L458.9,95.0;M481.7,78.4L463.9,92.6M481.7,78.4L456.5,57.4M481.7,78.4L470.4,56.2M481.7,78.4L450.6,90.0M436.9,69.3L463.9,92.6M436.9,69.3L456.5,57.4M436.9,69.3L470.4,56.2M436.9,69.3L450.6,90.0M463.9,92.6L470.4,56.2M470.4,56.2L456.5,57.4M456.5,57.4L450.6,90.0M450.6,90.0L463.9,92.6;M479.3,77.9L469.7,89.6M479.3,77.9L451.4,60.2M479.3,77.9L471.5,53.8M479.3,77.9L449.3,92.9M438.9,69.7L469.7,89.6M438.9,69.7L451.4,60.2M438.9,69.7L471.5,53.8M438.9,69.7L449.3,92.9M469.7,89.6L471.5,53.8M471.5,53.8L451.4,60.2M451.4,60.2L449.3,92.9M449.3,92.9L469.7,89.6;M476.2,77.3L475.4,85.9M476.2,77.3L446.2,63.3M476.2,77.3L470.5,51.8M476.2,77.3L449.9,95.4M441.8,70.3L475.4,85.9M441.8,70.3L446.2,63.3M441.8,70.3L470.5,51.8M441.8,70.3L449.9,95.4M475.4,85.9L470.5,51.8M470.5,51.8L446.2,63.3M446.2,63.3L449.9,95.4M449.9,95.4L475.4,85.9;M472.6,76.6L480.2,81.8M472.6,76.6L441.5,66.9M472.6,76.6L467.7,50.4M472.6,76.6L452.4,97.3M445.5,71.1L480.2,81.8M445.5,71.1L441.5,66.9M445.5,71.1L467.7,50.4M445.5,71.1L452.4,97.3M480.2,81.8L467.7,50.4M467.7,50.4L441.5,66.9M441.5,66.9L452.4,97.3M452.4,97.3L480.2,81.8;M468.6,75.7L483.4,77.2M468.6,75.7L438.0,70.9M468.6,75.7L463.6,49.6M468.6,75.7L456.4,98.5M450.0,72.0L483.4,77.2M450.0,72.0L438.0,70.9M450.0,72.0L463.6,49.6M450.0,72.0L456.4,98.5M483.4,77.2L463.6,49.6M463.6,49.6L438.0,70.9M438.0,70.9L456.4,98.5M456.4,98.5L483.4,77.2;M464.4,74.9L484.6,72.6M464.4,74.9L436.1,75.4M464.4,74.9L458.8,49.4M464.4,74.9L461.2,98.8M454.9,73.0L484.6,72.6M454.9,73.0L436.1,75.4M454.9,73.0L458.8,49.4M454.9,73.0L461.2,98.8M484.6,72.6L458.8,49.4M458.8,49.4L436.1,75.4M436.1,75.4L461.2,98.8M461.2,98.8L484.6,72.6;M460.0,74.0L484.0,67.9M460.0,74.0L436.0,80.1M460.0,74.0L453.9,50.0M460.0,74.0L466.1,98.0M460.0,74.0L484.0,67.9M460.0,74.0L436.0,80.1M460.0,74.0L453.9,50.0M460.0,74.0L466.1,98.0M484.0,67.9L453.9,50.0M453.9,50.0L436.0,80.1M436.0,80.1L466.1,98.0M466.1,98.0L484.0,67.9;M455.6,73.1L481.7,63.4M455.6,73.1L437.8,84.9M455.6,73.1L449.5,51.5M455.6,73.1L470.3,96.1M465.1,75.0L481.7,63.4M465.1,75.0L437.8,84.9M465.1,75.0L449.5,51.5M465.1,75.0L470.3,96.1M481.7,63.4L449.5,51.5M449.5,51.5L437.8,84.9M437.8,84.9L470.3,96.1M470.3,96.1L481.7,63.4;M451.4,72.3L478.2,59.2M451.4,72.3L441.0,89.4M451.4,72.3L446.2,54.0M451.4,72.3L473.1,93.1M470.0,76.0L478.2,59.2M470.0,76.0L441.0,89.4M470.0,76.0L446.2,54.0M470.0,76.0L473.1,93.1M478.2,59.2L446.2,54.0M446.2,54.0L441.0,89.4M441.0,89.4L473.1,93.1M473.1,93.1L478.2,59.2;M447.4,71.4L474.1,55.6M447.4,71.4L445.2,93.3M447.4,71.4L444.5,57.5M447.4,71.4L474.3,89.2M474.5,76.9L474.1,55.6M474.5,76.9L445.2,93.3M474.5,76.9L444.5,57.5M474.5,76.9L474.3,89.2M474.1,55.6L444.5,57.5M444.5,57.5L445.2,93.3M445.2,93.3L474.3,89.2M474.3,89.2L474.1,55.6;M443.8,70.7L470.1,52.6M443.8,70.7L449.5,96.2M443.8,70.7L444.6,62.1M443.8,70.7L473.8,84.7M478.2,77.7L470.1,52.6M478.2,77.7L449.5,96.2M478.2,77.7L444.6,62.1M478.2,77.7L473.8,84.7M470.1,52.6L444.6,62.1M444.6,62.1L449.5,96.2M449.5,96.2L473.8,84.7M473.8,84.7L470.1,52.6;M440.7,70.1L466.7,50.6M440.7,70.1L453.2,97.9M440.7,70.1L446.4,67.5M440.7,70.1L471.9,79.7M481.1,78.3L466.7,50.6M481.1,78.3L453.2,97.9M481.1,78.3L446.4,67.5M481.1,78.3L471.9,79.7M466.7,50.6L446.4,67.5M446.4,67.5L453.2,97.9M453.2,97.9L471.9,79.7M471.9,79.7L466.7,50.6;M438.3,69.6L464.4,49.6M438.3,69.6L455.6,98.2M438.3,69.6L449.7,73.5M438.3,69.6L468.9,74.5M483.1,78.7L464.4,49.6M483.1,78.7L455.6,98.2M483.1,78.7L449.7,73.5M483.1,78.7L468.9,74.5M464.4,49.6L449.7,73.5M449.7,73.5L455.6,98.2M455.6,98.2L468.9,74.5M468.9,74.5L464.4,49.6;M436.6,69.3L463.6,49.8M436.6,69.3L456.5,97.2M436.6,69.3L453.7,79.6M436.6,69.3L465.4,69.2M484.2,78.9L463.6,49.8M484.2,78.9L456.5,97.2M484.2,78.9L453.7,79.6M484.2,78.9L465.4,69.2M463.6,49.8L453.7,79.6M453.7,79.6L456.5,97.2M456.5,97.2L465.4,69.2M465.4,69.2L463.6,49.8;M435.7,69.1L464.6,51.3M435.7,69.1L455.7,95.1M435.7,69.1L457.7,85.4M435.7,69.1L462.0,64.2M484.3,78.9L464.6,51.3M484.3,78.9L455.7,95.1M484.3,78.9L457.7,85.4M484.3,78.9L462.0,64.2M464.6,51.3L457.7,85.4M457.7,85.4L455.7,95.1M455.7,95.1L462.0,64.2M462.0,64.2L464.6,51.3;M435.8,69.1L467.1,54.3M435.8,69.1L453.5,91.9M435.8,69.1L460.9,90.4M435.8,69.1L459.2,59.6M483.4,78.7L467.1,54.3M483.4,78.7L453.5,91.9M483.4,78.7L460.9,90.4M483.4,78.7L459.2,59.6M467.1,54.3L460.9,90.4M460.9,90.4L453.5,91.9M453.5,91.9L459.2,59.6M459.2,59.6L467.1,54.3;M436.9,69.3L470.8,58.4M436.9,69.3L450.3,87.9M436.9,69.3L462.6,94.4M436.9,69.3L457.6,55.6M481.7,78.4L470.8,58.4M481.7,78.4L450.3,87.9M481.7,78.4L462.6,94.4M481.7,78.4L457.6,55.6M470.8,58.4L462.6,94.4M462.6,94.4L450.3,87.9M450.3,87.9L457.6,55.6M457.6,55.6L470.8,58.4;M438.9,69.7L475.0,63.4M438.9,69.7L446.7,83.4M438.9,69.7L462.7,97.1M438.9,69.7L457.5,52.5M479.3,77.9L475.0,63.4M479.3,77.9L446.7,83.4M479.3,77.9L462.7,97.1M479.3,77.9L457.5,52.5M475.0,63.4L462.7,97.1M462.7,97.1L446.7,83.4M446.7,83.4L457.5,52.5M457.5,52.5L475.0,63.4;M441.8,70.3L478.9,69.0M441.8,70.3L443.1,78.5M441.8,70.3L461.0,98.5M441.8,70.3L459.0,50.4M476.2,77.3L478.9,69.0M476.2,77.3L443.1,78.5M476.2,77.3L461.0,98.5M476.2,77.3L459.0,50.4M478.9,69.0L461.0,98.5M461.0,98.5L443.1,78.5M443.1,78.5L459.0,50.4M459.0,50.4L478.9,69.0;M445.5,71.1L481.6,74.7M445.5,71.1L440.2,73.3M445.5,71.1L457.9,98.7M445.5,71.1L462.1,49.6M472.6,76.6L481.6,74.7M472.6,76.6L440.2,73.3M472.6,76.6L457.9,98.7M472.6,76.6L462.1,49.6M481.6,74.7L457.9,98.7M457.9,98.7L440.2,73.3M440.2,73.3L462.1,49.6M462.1,49.6L481.6,74.7;M450.0,72.0L482.8,80.1M450.0,72.0L438.6,68.3M450.0,72.0L453.8,97.9M450.0,72.0L466.2,50.0M468.6,75.7L482.8,80.1M468.6,75.7L438.6,68.3M468.6,75.7L453.8,97.9M468.6,75.7L466.2,50.0M482.8,80.1L453.8,97.9M453.8,97.9L438.6,68.3M438.6,68.3L466.2,50.0M466.2,50.0L482.8,80.1;M454.9,73.0L482.1,84.9M454.9,73.0L438.5,63.4M454.9,73.0L449.3,96.2M454.9,73.0L470.8,51.6M464.4,74.9L482.1,84.9M464.4,74.9L438.5,63.4M464.4,74.9L449.3,96.2M464.4,74.9L470.8,51.6M482.1,84.9L449.3,96.2M449.3,96.2L438.5,63.4M438.5,63.4L470.8,51.6M470.8,51.6L482.1,84.9;M460.0,74.0L479.7,89.0M460.0,74.0L440.3,59.0M460.0,74.0L445.0,93.7M460.0,74.0L475.0,54.3M460.0,74.0L479.7,89.0M460.0,74.0L440.3,59.0M460.0,74.0L445.0,93.7M460.0,74.0L475.0,54.3M479.7,89.0L445.0,93.7M445.0,93.7L440.3,59.0M440.3,59.0L475.0,54.3M475.0,54.3L479.7,89.0;M465.1,75.0L475.8,92.2M465.1,75.0L443.8,55.3M465.1,75.0L441.6,90.6M465.1,75.0L478.1,57.7M455.6,73.1L475.8,92.2M455.6,73.1L443.8,55.3M455.6,73.1L441.6,90.6M455.6,73.1L478.1,57.7M475.8,92.2L441.6,90.6M441.6,90.6L443.8,55.3M443.8,55.3L478.1,57.7M478.1,57.7L475.8,92.2;M470.0,76.0L471.0,94.7M470.0,76.0L448.5,52.4M470.0,76.0L439.5,87.1M470.0,76.0L479.5,61.5M451.4,72.3L471.0,94.7M451.4,72.3L448.5,52.4M451.4,72.3L439.5,87.1M451.4,72.3L479.5,61.5M471.0,94.7L439.5,87.1M439.5,87.1L448.5,52.4M448.5,52.4L479.5,61.5M479.5,61.5L471.0,94.7;M474.5,76.9L465.9,96.5M474.5,76.9L453.9,50.5M474.5,76.9L439.3,83.1M474.5,76.9L479.1,65.6M447.4,71.4L465.9,96.5M447.4,71.4L453.9,50.5M447.4,71.4L439.3,83.1M447.4,71.4L479.1,65.6M465.9,96.5L439.3,83.1M439.3,83.1L453.9,50.5M453.9,50.5L479.1,65.6M479.1,65.6L465.9,96.5;M478.2,77.7L461.0,97.6M478.2,77.7L459.0,49.5M478.2,77.7L441.1,79.0M478.2,77.7L476.9,69.5M443.8,70.7L461.0,97.6M443.8,70.7L459.0,49.5M443.8,70.7L441.1,79.0M443.8,70.7L476.9,69.5M461.0,97.6L441.1,79.0M441.1,79.0L459.0,49.5M459.0,49.5L476.9,69.5M476.9,69.5L461.0,97.6;M481.1,78.3L457.0,98.2M481.1,78.3L463.0,49.4M481.1,78.3L444.9,74.7M481.1,78.3L473.1,73.4M440.7,70.1L457.0,98.2M440.7,70.1L463.0,49.4M440.7,70.1L444.9,74.7M440.7,70.1L473.1,73.4M457.0,98.2L444.9,74.7M444.9,74.7L463.0,49.4M463.0,49.4L473.1,73.4M473.1,73.4L457.0,98.2;M483.1,78.7L454.5,98.2M483.1,78.7L465.4,50.0M483.1,78.7L450.3,70.5M483.1,78.7L468.4,77.0M438.3,69.6L454.5,98.2M438.3,69.6L465.4,50.0M438.3,69.6L450.3,70.5M438.3,69.6L468.4,77.0M454.5,98.2L450.3,70.5M450.3,70.5L465.4,50.0M465.4,50.0L468.4,77.0M468.4,77.0L454.5,98.2;M484.2,78.9L453.9,97.7M484.2,78.9L465.8,51.2M484.2,78.9L456.4,66.4M484.2,78.9L463.1,80.5M436.6,69.3L453.9,97.7M436.6,69.3L465.8,51.2M436.6,69.3L456.4,66.4M436.6,69.3L463.1,80.5M453.9,97.7L456.4,66.4M456.4,66.4L465.8,51.2M465.8,51.2L463.1,80.5M463.1,80.5L453.9,97.7;M484.3,78.9L455.4,96.7M484.3,78.9L464.3,52.9M484.3,78.9L462.3,62.6M484.3,78.9L458.0,83.8M435.7,69.1L455.4,96.7M435.7,69.1L464.3,52.9M435.7,69.1L462.3,62.6M435.7,69.1L458.0,83.8M455.4,96.7L462.3,62.6M462.3,62.6L464.3,52.9M464.3,52.9L458.0,83.8M458.0,83.8L455.4,96.7" dur="8.5s" repeatCount="indefinite" />
+</path></g>
+  <text x="460" y="110" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.2" fill="#676370" letter-spacing="1.4">KAMUI CORE</text>
+
+  <g><path d="M 199,160 Q 250.0,118 301,140" fill="none" stroke="#D91F36" stroke-width="1.6" stroke-opacity="0.38" stroke-dasharray="5 4">
+  <animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.2s" repeatCount="indefinite" />
+</path>
+<circle r="3.4" fill="#F5F3F5" filter="url(#kcGlow)">
+  <animateMotion dur="2.0s" begin="0.00s" repeatCount="indefinite" path="M 199,160 Q 250.0,118 301,140" />
+</circle>
+<circle r="6" fill="#D91F36" opacity="0.45">
+  <animateMotion dur="2.0s" begin="0.00s" repeatCount="indefinite" path="M 199,160 Q 250.0,118 301,140" />
+</circle><path d="M 409,140 Q 460.0,118 511,160" fill="none" stroke="#D91F36" stroke-width="1.6" stroke-opacity="0.38" stroke-dasharray="5 4">
+  <animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.2s" repeatCount="indefinite" />
+</path>
+<circle r="3.4" fill="#F5F3F5" filter="url(#kcGlow)">
+  <animateMotion dur="2.0s" begin="0.50s" repeatCount="indefinite" path="M 409,140 Q 460.0,118 511,160" />
+</circle>
+<circle r="6" fill="#D91F36" opacity="0.45">
+  <animateMotion dur="2.0s" begin="0.50s" repeatCount="indefinite" path="M 409,140 Q 460.0,118 511,160" />
+</circle><path d="M 619,160 Q 670.0,118 721,140" fill="none" stroke="#D91F36" stroke-width="1.6" stroke-opacity="0.38" stroke-dasharray="5 4">
+  <animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.2s" repeatCount="indefinite" />
+</path>
+<circle r="3.4" fill="#F5F3F5" filter="url(#kcGlow)">
+  <animateMotion dur="2.0s" begin="1.00s" repeatCount="indefinite" path="M 619,160 Q 670.0,118 721,140" />
+</circle>
+<circle r="6" fill="#D91F36" opacity="0.45">
+  <animateMotion dur="2.0s" begin="1.00s" repeatCount="indefinite" path="M 619,160 Q 670.0,118 721,140" />
+</circle></g>
+  <ellipse cx="145" cy="232" rx="54" ry="18" fill="#000000" opacity="0.58" />
+<g>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="3.8s" begin="0.0s" repeatCount="indefinite" />
+  <polygon points="72.3,168.0 145.0,210.0 145.0,238.0 72.3,196.0" fill="#0f0910" fill-opacity="0.96" stroke="#D91F36" stroke-width="1.15" stroke-linejoin="round" />
+<polygon points="217.7,168.0 145.0,210.0 145.0,238.0 217.7,196.0" fill="#140b12" fill-opacity="0.96" stroke="#D91F36" stroke-width="1.15" stroke-linejoin="round" />
+<polygon points="145.0,126.0 217.7,168.0 145.0,210.0 72.3,168.0" fill="#1b0c12" fill-opacity="0.96" stroke="#D91F36" stroke-width="1.15" stroke-linejoin="round" />
+  <polygon points="86.1,149.0 145.0,183.0 145.0,194.0 86.1,160.0" fill="#130a10" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+<polygon points="203.9,149.0 145.0,183.0 145.0,194.0 203.9,160.0" fill="#1a0b12" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+<polygon points="145.0,115.0 203.9,149.0 145.0,183.0 86.1,149.0" fill="#260d15" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+  <circle cx="145.0" cy="149.0" r="4" fill="#D91F36" filter="url(#kcGlow)" />
+  <rect x="71" y="237" width="148" height="58" rx="8" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.1" />
+  <line x1="81" y1="237.5" x2="209" y2="237.5" stroke="#D91F36" stroke-width="1.2" stroke-opacity="0.7" />
+  <text x="145" y="255" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="bold" fill="#F5F3F5">01 // SUBIX</text>
+  <text x="145" y="271" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" fill="#96929D">68 OSINT + Multi-DNS</text>
+  <text x="145" y="286" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.6" fill="#676370">Go Engine · <tspan fill="#D91F36">Wildcard Filter</tspan></text>
+</g><ellipse cx="355" cy="212" rx="54" ry="18" fill="#000000" opacity="0.58" />
+<g>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="3.8s" begin="0.7s" repeatCount="indefinite" />
+  <polygon points="282.3,148.0 355.0,190.0 355.0,218.0 282.3,176.0" fill="#0f0910" fill-opacity="0.96" stroke="#B8192E" stroke-width="1.15" stroke-linejoin="round" />
+<polygon points="427.7,148.0 355.0,190.0 355.0,218.0 427.7,176.0" fill="#140b12" fill-opacity="0.96" stroke="#B8192E" stroke-width="1.15" stroke-linejoin="round" />
+<polygon points="355.0,106.0 427.7,148.0 355.0,190.0 282.3,148.0" fill="#1b0c12" fill-opacity="0.96" stroke="#B8192E" stroke-width="1.15" stroke-linejoin="round" />
+  <polygon points="296.1,129.0 355.0,163.0 355.0,174.0 296.1,140.0" fill="#130a10" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+<polygon points="413.9,129.0 355.0,163.0 355.0,174.0 413.9,140.0" fill="#1a0b12" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+<polygon points="355.0,95.0 413.9,129.0 355.0,163.0 296.1,129.0" fill="#260d15" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+  <circle cx="355.0" cy="129.0" r="4" fill="#D91F36" filter="url(#kcGlow)" />
+  <rect x="281" y="217" width="148" height="58" rx="8" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.1" />
+  <line x1="291" y1="217.5" x2="419" y2="217.5" stroke="#D91F36" stroke-width="1.2" stroke-opacity="0.7" />
+  <text x="355" y="235" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="bold" fill="#F5F3F5">02 // URLREEPER</text>
+  <text x="355" y="251" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" fill="#96929D">Chromium SPA Spider</text>
+  <text x="355" y="266" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.6" fill="#676370">Go Engine · <tspan fill="#D91F36">Wayback + OTX</tspan></text>
+</g><ellipse cx="565" cy="232" rx="54" ry="18" fill="#000000" opacity="0.58" />
+<g>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="3.8s" begin="1.4s" repeatCount="indefinite" />
+  <polygon points="492.3,168.0 565.0,210.0 565.0,238.0 492.3,196.0" fill="#0f0910" fill-opacity="0.96" stroke="#D91F36" stroke-width="1.15" stroke-linejoin="round" />
+<polygon points="637.7,168.0 565.0,210.0 565.0,238.0 637.7,196.0" fill="#140b12" fill-opacity="0.96" stroke="#D91F36" stroke-width="1.15" stroke-linejoin="round" />
+<polygon points="565.0,126.0 637.7,168.0 565.0,210.0 492.3,168.0" fill="#1b0c12" fill-opacity="0.96" stroke="#D91F36" stroke-width="1.15" stroke-linejoin="round" />
+  <polygon points="506.1,149.0 565.0,183.0 565.0,194.0 506.1,160.0" fill="#130a10" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+<polygon points="623.9,149.0 565.0,183.0 565.0,194.0 623.9,160.0" fill="#1a0b12" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+<polygon points="565.0,115.0 623.9,149.0 565.0,183.0 506.1,149.0" fill="#260d15" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+  <circle cx="565.0" cy="149.0" r="4" fill="#D91F36" filter="url(#kcGlow)" />
+  <rect x="491" y="237" width="148" height="58" rx="8" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.1" />
+  <line x1="501" y1="237.5" x2="629" y2="237.5" stroke="#D91F36" stroke-width="1.2" stroke-opacity="0.7" />
+  <text x="565" y="255" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="bold" fill="#F5F3F5">03 // VULNCAT</text>
+  <text x="565" y="271" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" fill="#96929D">Value-Shape Triage</text>
+  <text x="565" y="286" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.6" fill="#676370">Go Engine · <tspan fill="#D91F36">SQLi/XSS/SSRF</tspan></text>
+</g><ellipse cx="775" cy="212" rx="54" ry="18" fill="#000000" opacity="0.58" />
+<g>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="3.8s" begin="2.1s" repeatCount="indefinite" />
+  <polygon points="702.3,148.0 775.0,190.0 775.0,218.0 702.3,176.0" fill="#0f0910" fill-opacity="0.96" stroke="#F5F3F5" stroke-width="1.15" stroke-linejoin="round" />
+<polygon points="847.7,148.0 775.0,190.0 775.0,218.0 847.7,176.0" fill="#140b12" fill-opacity="0.96" stroke="#F5F3F5" stroke-width="1.15" stroke-linejoin="round" />
+<polygon points="775.0,106.0 847.7,148.0 775.0,190.0 702.3,148.0" fill="#1b0c12" fill-opacity="0.96" stroke="#F5F3F5" stroke-width="1.15" stroke-linejoin="round" />
+  <polygon points="716.1,129.0 775.0,163.0 775.0,174.0 716.1,140.0" fill="#130a10" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+<polygon points="833.9,129.0 775.0,163.0 775.0,174.0 833.9,140.0" fill="#1a0b12" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+<polygon points="775.0,95.0 833.9,129.0 775.0,163.0 716.1,129.0" fill="#260d15" fill-opacity="0.9" stroke="#D91F36" stroke-width="0.95" stroke-linejoin="round" />
+  <circle cx="775.0" cy="129.0" r="4" fill="#D91F36" filter="url(#kcGlow)" />
+  <rect x="701" y="217" width="148" height="58" rx="8" fill="#12121A" stroke="#F5F3F5" stroke-opacity="0.1" />
+  <line x1="711" y1="217.5" x2="839" y2="217.5" stroke="#D91F36" stroke-width="1.2" stroke-opacity="0.7" />
+  <text x="775" y="235" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="bold" fill="#F5F3F5">04 // VERIFY</text>
+  <text x="775" y="251" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" fill="#96929D">XSSReaper · Phantom</text>
+  <text x="775" y="266" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.6" fill="#676370">Go · Python · <tspan fill="#D91F36">Zero-FP PoCs</tspan></text>
+</g>
+</svg>
