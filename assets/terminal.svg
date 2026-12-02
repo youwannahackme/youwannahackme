@@ -219,11 +219,11 @@
 
     <text y="240" x="0" xml:space="preserve"><tspan fill="#FF4D6D" font-weight="bold">&gt;&gt;&gt; Subix Engine: </tspan><tspan fill="#CBD5E1">68 OSINT feeds active • Wildcard DNS filter ARMED</tspan></text>
     <!-- Animated Subix Progress Bar -->
-    <rect x="0" y="250" width="405" height="5" rx="2.5" fill="#1d0b2c" />
+    <rect x="0" y="250" width="420" height="5" rx="2.5" fill="#1d0b2c" />
     <rect x="0" y="250" width="320" height="5" rx="2.5" fill="#FF0033">
-      <animate attributeName="width" values="110;405;310;405" dur="4.2s" repeatCount="indefinite" />
+      <animate attributeName="width" values="60;420;340;420" dur="4.2s" repeatCount="indefinite" />
     </rect>
-    <text x="418" y="256" font-size="9.5" fill="#FF4D6D" font-weight="bold">SCANNING</text>
+    <text x="432" y="256" font-size="9.5" fill="#FF4D6D" font-weight="bold">SCANNING</text>
 
     <text y="278" x="0" xml:space="preserve"><tspan fill="#C084FC" font-weight="bold">&gt;&gt;&gt; URLReeper + Vulncat: </tspan><tspan fill="#CBD5E1">Spider + Value-shape heuristics ONLINE</tspan></text>
 

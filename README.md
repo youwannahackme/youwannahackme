@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- ================= HERO ANIMATED 3D OBITO BANNER ================= -->
+<!-- ================= HERO ANIMATED OBITO BANNER ================= -->
 <a href="https://github.com/youwannahackme">
-  <img width="100%" src="./assets/banner.svg" alt="Obito Uchiha - whoami_404 // YouWannaHackMe 3D Master Banner" />
+  <img width="100%" src="./assets/banner.svg" alt="Obito Uchiha - whoami_404 // YouWannaHackMe Master Banner" />
 </a>
 
 <br>
@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Shoaib%20Arshad-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0414" alt="LinkedIn" />
   </a>
   <a href="https://github.com/youwannahackme">
-    <img src="https://img.shields.io/badge/GitHub-youwannahackme-38BDF8?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0414" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-youwannahackme-1E1B2E?style=for-the-badge&logo=github&logoColor=FF0033&labelColor=0a0414" alt="GitHub" />
   </a>
   <a href="https://portswigger.net/web-security">
     <img src="https://img.shields.io/badge/PortSwigger-Academy%20Shinobi-FF5500?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=0a0414" alt="PortSwigger" />
@@ -35,7 +35,7 @@
 
 <!-- ================= CHAKRA PROFILE VIEW COUNTER ================= -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=youwannahackme&label=CHAKRA%20SCANS&color=FF0033&style=for-the-badge&labelColor=0a0414&base=100" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=youwannahackme&label=CHAKRA%20SCANS&color=FF0033&style=for-the-badge&base=100" alt="Profile Views" />
 </p>
 
 </div>
@@ -54,16 +54,14 @@
 
 <table>
   <tr>
-    <td width="34%" align="center" valign="middle">
+    <td width="38%" align="center" valign="middle">
       <a href="https://github.com/youwannahackme">
-        <img width="250" src="./assets/obito_eye.gif" alt="Obito Mangekyo Sharingan Kamui Activation" />
+        <img width="100%" src="./assets/obito_eye.gif" alt="Obito Mangekyo Sharingan Kamui Activation" style="border-radius: 12px; border: 1.5px solid #FF0033;" />
       </a>
-      <br><br>
-      <img src="https://img.shields.io/badge/%E7%A5%9E%E5%A8%81_%E2%80%A2_%E8%99%9A%E5%8C%96-KAMUI_INTANGIBLE-FF0033?style=for-the-badge&labelColor=0a0414" alt="Kamui Intangible" />
       <br>
-      <sub><i>「 Reality is but an illusion. 」</i></sub>
+      <sub><i>「 神威 • 虚化 — Reality is but an illusion. 」</i></sub>
     </td>
-    <td width="66%" valign="middle">
+    <td width="62%" valign="middle">
       <h3>🔥 Operator: <code>whoami_404</code> // Shoaib Arshad</h3>
       <p>
         Cybersecurity researcher, bug bounty hunter, and offensive toolsmith engineering high-speed security software from first principles — specializing in <b>high-velocity subdomain discovery</b>, <b>active/passive spidering frameworks</b>, <b>heuristic attack-surface classifiers</b>, and <b>real-time CVE triage engines</b>.
@@ -75,10 +73,11 @@
         Currently advancing through <b>PortSwigger Web Security Academy</b> and <b>Hack The Box</b> while testing live targets and preparing for Red Team / Penetration Testing opportunities.
       </p>
       <p>
-        <img src="https://img.shields.io/badge/ROLE-RED_TEAM_%2F_PENTEST-FF0033?style=flat-square&labelColor=0a0414" alt="Role" />
-        <img src="https://img.shields.io/badge/PRIMARY-GO_%E2%80%A2_PYTHON_%E2%80%A2_JS-8B5CF6?style=flat-square&labelColor=0a0414" alt="Primary Stack" />
-        <img src="https://img.shields.io/badge/LABS-PORTSWIGGER_%2B_HTB-38BDF8?style=flat-square&labelColor=0a0414" alt="Labs" />
-        <img src="https://img.shields.io/badge/ARSENAL-6_OFFENSIVE_ENGINES-F59E0B?style=flat-square&labelColor=0a0414" alt="Arsenal" />
+        <blockquote>
+          <i>"In the ninja world, those who break the rules are scum, that's true, but those who abandon recon are worse than scum. There is no perimeter when you phase through reality."</i>
+          <br>
+          <b>— Obito Uchiha (うちは オビト)</b>
+        </blockquote>
       </p>
     </td>
   </tr>
@@ -98,24 +97,6 @@
   <img width="100%" src="./assets/terminal.svg" alt="Akatsuki Kamui 3D Offensive Terminal" />
 </div>
 
-<br>
-
-<!-- ================= AKATSUKI MOTION TELEMETRY STRIP ================= -->
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img height="205" src="./assets/obito_anim1.gif" alt="Obito Akatsuki Cloak Recon" />
-      <br><br>
-      <img src="https://img.shields.io/badge/PHASE_01-RECON_FIRST-FF0033?style=flat-square&labelColor=0a0414" alt="Recon First" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img height="205" src="./assets/obito_anim2.gif" alt="Obito Rain Village Shadow" />
-      <br><br>
-      <img src="https://img.shields.io/badge/PHASE_02-EXPLOIT_SECOND-8B5CF6?style=flat-square&labelColor=0a0414" alt="Exploit Second" />
-    </td>
-  </tr>
-</table>
-
 <br><br>
 
 <!-- ================= KAMUI VOID RIFT DIVIDER ================= -->
@@ -130,8 +111,8 @@
 
 <div align="center">
 
-<!-- ANIMATED 3D SKILLS MATRIX -->
-<img width="100%" src="./assets/skills.svg" alt="Six Paths Ocular Arsenal & 3D Skills Matrix" />
+<!-- ANIMATED SKILLS MATRIX -->
+<img width="100%" src="./assets/skills.svg" alt="Six Paths Ocular Arsenal & Skills Matrix" />
 
 <br><br>
 
@@ -144,11 +125,11 @@
 
 <!-- OFFSEC SPECIALIZATION BADGES -->
 <p align="center">
-  <img src="https://img.shields.io/badge/RECON-SUBDOMAIN_OSINT_(68%2B_FEEDS)-FF0033?style=for-the-badge&logo=target&logoColor=white&labelColor=0a0414" alt="Subdomain OSINT" />
-  <img src="https://img.shields.io/badge/CRAWLING-ACTIVE_%2B_PASSIVE_SPIDER-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0414" alt="Crawling" />
-  <img src="https://img.shields.io/badge/ANALYSIS-VALUE--SHAPE_HEURISTICS-38BDF8?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0a0414" alt="Heuristics" />
-  <img src="https://img.shields.io/badge/VULN_SURFACE-XSS_%2F_SSRF_%2F_IDOR_%2F_CORS-FF2A55?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0a0414" alt="Vulnerability Surface" />
-  <img src="https://img.shields.io/badge/INTEL-CVSS_%2F_EPSS_%2F_CISA_KEV-F59E0B?style=for-the-badge&logo=shield&logoColor=white&labelColor=0a0414" alt="Threat Intel" />
+  <img src="https://img.shields.io/badge/Recon-Subdomain%20OSINT%20(68%2B%20Feeds)-FF0033?style=flat-square&logo=target&logoColor=white" />
+  <img src="https://img.shields.io/badge/Crawling-Active%20%2B%20Passive%20Spidering-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Analysis-Value--Shape%20Heuristics-A855F7?style=flat-square&logo=codeforces&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vulnerability-XSS%20%2F%20SSRF%20%2F%20IDOR%20%2F%20CORS-FF2A55?style=flat-square&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Intelligence-CVSS%20%2F%20EPSS%20%2F%20CISA%20KEV-F59E0B?style=flat-square&logo=shield&logoColor=white" />
 </p>
 
 </div>
@@ -175,25 +156,18 @@
 <!-- ANIMATED 3D PROJECTS SHOWCASE -->
 <img width="100%" src="./assets/projects.svg" alt="Featured Shinobi Tooling 3D Matrix" />
 
-<br><br>
-
-<!-- 3D COLOR-CODED ARSENAL SPECIFICATION MATRIX -->
-<img width="100%" src="./assets/arsenal_table_3d.svg" alt="Color-Coded 3D Arsenal Specification Matrix" />
-
 </div>
 
 <br>
 
-### 🔗 Quick-Launch Color-Coded Repository Index
-
-| Engine | Core Tech | Domain | Architecture &amp; Capabilities | Live Status |
-|---|:---:|:---:|---|:---:|
-| <a href="https://github.com/youwannahackme/subix"><img src="https://img.shields.io/badge/%E2%9A%A1_SUBIX-REPOSITORY-FF0033?style=for-the-badge&labelColor=0a0414" alt="Subix" /></a> | <img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /> | <img src="https://img.shields.io/badge/OSINT-68_FEEDS-FF0033?style=flat-square&labelColor=0a0414" alt="OSINT" /> | Hybrid subdomain enumeration merging **68 passive OSINT feeds**, active multi-threaded DNS resolution, wildcard filtering &amp; recursive scanning. | <img src="https://img.shields.io/badge/STATUS-OPERATIONAL-FF0033?style=flat-square&labelColor=0a0414" alt="Operational" /> |
-| <a href="https://github.com/youwannahackme/urlreeper"><img src="https://img.shields.io/badge/%F0%9F%95%B7%EF%B8%8F_URLREEPER-REPOSITORY-8B5CF6?style=for-the-badge&labelColor=0a0414" alt="URLReeper" /></a> | <img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /> | <img src="https://img.shields.io/badge/CRAWLER-HYBRID-8B5CF6?style=flat-square&labelColor=0a0414" alt="Crawler" /> | High-speed web crawling &amp; spidering framework uniting passive archives (Wayback, OTX, AlienVault) with concurrent active crawling. | <img src="https://img.shields.io/badge/STATUS-HIGH--SPEED-8B5CF6?style=flat-square&labelColor=0a0414" alt="High-Speed" /> |
-| <a href="https://github.com/youwannahackme/vulncat"><img src="https://img.shields.io/badge/%F0%9F%8E%AF_VULNCAT-REPOSITORY-38BDF8?style=for-the-badge&labelColor=0a0414" alt="Vulncat" /></a> | <img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /> | <img src="https://img.shields.io/badge/TRIAGE-HEURISTICS-38BDF8?style=flat-square&labelColor=0a0414" alt="Triage" /> | Vulnerability-surface URL classifier replacing flat regex with multi-signal heuristics, value-shape analysis &amp; REST API context awareness. | <img src="https://img.shields.io/badge/STATUS-HEURISTIC-38BDF8?style=flat-square&labelColor=0a0414" alt="Heuristic" /> |
-| <a href="https://github.com/youwannahackme/RefleX"><img src="https://img.shields.io/badge/%F0%9F%94%A5_REFLEX-REPOSITORY-FF2A55?style=for-the-badge&labelColor=0a0414" alt="RefleX" /></a> | <img src="https://img.shields.io/badge/PYTHON-FFD43B?style=flat-square&logo=python&logoColor=050814" alt="Python" /> | <img src="https://img.shields.io/badge/EXPLOIT-XSS_SCANNER-FF2A55?style=flat-square&labelColor=0a0414" alt="XSS" /> | Concurrent scanner for reflected URL parameters &amp; XSS, featuring case-insensitive matching and HTML-context severity scoring. | <img src="https://img.shields.io/badge/STATUS-SCORING-FF2A55?style=flat-square&labelColor=0a0414" alt="Scoring" /> |
-| <a href="https://github.com/youwannahackme/CVE-Hunter-Extention"><img src="https://img.shields.io/badge/%F0%9F%9B%A1%EF%B8%8F_CVE_HUNTER-REPOSITORY-F59E0B?style=for-the-badge&labelColor=0a0414" alt="CVE Hunter" /></a> | <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=050814" alt="JavaScript" /> | <img src="https://img.shields.io/badge/INTEL-EPSS_%2F_KEV-F59E0B?style=flat-square&labelColor=0a0414" alt="Intel" /> | Chrome extension for single-lookup CVE triage — CVSS base scoring, EPSS probability, CISA KEV status &amp; instant GitHub PoC discovery. | <img src="https://img.shields.io/badge/STATUS-EXTENSION-F59E0B?style=flat-square&labelColor=0a0414" alt="Extension" /> |
-| <a href="https://github.com/youwannahackme/ScriptSentry-Extention"><img src="https://img.shields.io/badge/%F0%9F%94%8D_SCRIPTSENTRY-REPOSITORY-C084FC?style=for-the-badge&labelColor=0a0414" alt="ScriptSentry" /></a> | <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=050814" alt="JavaScript" /> | <img src="https://img.shields.io/badge/BROWSER-JS_INTERCEPT-C084FC?style=flat-square&labelColor=0a0414" alt="Interceptor" /> | Chrome extension monitoring and intercepting every loaded JS URL in real time, risk-categorized with embedded secret leak detection. | <img src="https://img.shields.io/badge/STATUS-INTERCEPTOR-C084FC?style=flat-square&labelColor=0a0414" alt="Interceptor" /> |
+| Shinobi Engine | Core Tech | Architecture &amp; Attack-Surface Capabilities | Status |
+|---|:---:|---|:---:|
+| ⚡ **[Subix](https://github.com/youwannahackme/subix)** | `Go` | Hybrid subdomain enumeration engine combining **68 passive OSINT sources** with active multi-threaded DNS resolution, dynamic wildcard filtering, and recursive scanning. | ![Active](https://img.shields.io/badge/STATUS-OPERATIONAL-FF0033?style=flat-square) |
+| 🕷️ **[URLReeper](https://github.com/youwannahackme/urlreeper)** | `Go` | High-speed web crawling &amp; spidering framework for security recon — merges passive discovery (Wayback, OTX, AlienVault) with concurrent active target crawling. | ![Active](https://img.shields.io/badge/STATUS-HIGH--SPEED-8B5CF6?style=flat-square) |
+| 🎯 **[Vulncat](https://github.com/youwannahackme/vulncat)** | `Go` | Vulnerability-surface URL classifier for bug bounty hunting. Replaces flat regex matching with multi-signal heuristics, parameter value-shape analysis, and REST API context awareness. | ![Active](https://img.shields.io/badge/STATUS-HEURISTIC-A855F7?style=flat-square) |
+| 🔥 **[RefleX](https://github.com/youwannahackme/RefleX)** | `Python` | High-performance concurrent scanner for reflected URL parameters and potential XSS, featuring case-insensitive matching and HTML-context severity scoring. | ![Active](https://img.shields.io/badge/STATUS-SCORING-FF2A55?style=flat-square) |
+| 🛡️ **[CVE Hunter Pro](https://github.com/youwannahackme/CVE-Hunter-Extention)** | `JavaScript` | Chrome extension for single-lookup CVE triage — CVSS base scoring, EPSS exploit probability, CISA KEV exploitation status, and GitHub PoC discovery in one popup. | ![Active](https://img.shields.io/badge/STATUS-EXTENSION-F59E0B?style=flat-square) |
+| 🔍 **[ScriptSentry](https://github.com/youwannahackme/ScriptSentry-Extention)** | `JavaScript` | Chrome extension that monitors and intercepts every JS URL a page loads in real time, auto-categorized by risk with embedded secret leak detection. | ![Active](https://img.shields.io/badge/STATUS-INTERCEPTOR-38BDF8?style=flat-square) |
 
 <br><br>
 
@@ -209,7 +183,7 @@
 
 <div align="center">
 
-<!-- LOCAL SELF-CONTAINED 3D METRICS CARD -->
+<!-- LOCAL SELF-CONTAINED METRICS CARD -->
 <a href="https://github.com/youwannahackme">
   <img width="100%" src="./assets/metrics.svg" alt="Repository Metrics and Language Distribution" />
 </a>
@@ -222,15 +196,6 @@
 </a>
 
 </div>
-
-<br>
-
-| Offensive Discipline | Primary Vector | Active Platforms &amp; Tooling | Readiness |
-|---|:---:|---|:---:|
-| <img src="https://img.shields.io/badge/SURFACE_RECON-SUBDOMAINS_%26_URLS-FF0033?style=flat-square&labelColor=0a0414" alt="Surface Recon" /> | `DNS / OSINT / HTTP` | **Subix** + **URLReeper** passive/active discovery pipelines | <img src="https://img.shields.io/badge/ARMED-100%25-FF0033?style=flat-square&labelColor=0a0414" alt="Armed" /> |
-| <img src="https://img.shields.io/badge/WEB_EXPLOITATION-XSS_%2F_SSRF_%2F_IDOR-8B5CF6?style=flat-square&labelColor=0a0414" alt="Web Exploitation" /> | `Heuristics / Fuzzing` | **Vulncat** + **RefleX** + **PortSwigger Academy** | <img src="https://img.shields.io/badge/ACTIVE-LABS-8B5CF6?style=flat-square&labelColor=0a0414" alt="Active" /> |
-| <img src="https://img.shields.io/badge/THREAT_INTELLIGENCE-CVE_%2F_EPSS_%2F_KEV-F59E0B?style=flat-square&labelColor=0a0414" alt="Threat Intel" /> | `Browser / API Triage` | **CVE Hunter Pro** + **ScriptSentry** Chrome extensions | <img src="https://img.shields.io/badge/LIVE-CHROME-F59E0B?style=flat-square&labelColor=0a0414" alt="Live" /> |
-| <img src="https://img.shields.io/badge/RED_TEAM_LABS-ADVERSARY_SIM-38BDF8?style=flat-square&labelColor=0a0414" alt="Red Team Labs" /> | `Linux / PrivEsc` | **Hack The Box** machines &amp; live bug bounty targets | <img src="https://img.shields.io/badge/IN_PROGRESS-HTB-38BDF8?style=flat-square&labelColor=0a0414" alt="HTB" /> |
 
 <br><br>
 
@@ -269,7 +234,7 @@
 
 <div align="center">
 
-<!-- ANIMATED 3D CYBER DISPATCH CARD -->
+<!-- ANIMATED CYBER DISPATCH CARD -->
 <a href="https://www.linkedin.com/in/shoaib-arshad-580681408/">
   <img width="100%" src="./assets/connect.svg" alt="Kamui Dispatch Protocol" />
 </a>
@@ -287,7 +252,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/youwannahackme">
-    <img src="https://img.shields.io/badge/GitHub-youwannahackme-38BDF8?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0414" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-youwannahackme-1E1B2E?style=for-the-badge&logo=github&logoColor=FF0033&labelColor=0a0414" alt="GitHub" />
   </a>
 </p>
 
